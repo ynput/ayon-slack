@@ -78,7 +78,7 @@ class CollectSlackFamiliesPlugin(BaseSettingsModel):
 
     profiles: list[CollectSlackFamilyProfile] = SettingsField(
         title="Profiles",
-        default_factory=CollectSlackFamilyProfile
+        default_factory=list
     )
 
 

@@ -9,6 +9,7 @@ class SlackSettings(BaseSettingsModel):
     token: str = SettingsField("", title="Auth Token")
 
     publish: SlackPublishPlugins = SettingsField(
+        default_factory=SlackPublishPlugins,
         title="Publish plugins",
         description="Fill combination of families, task names and hosts "
                     "when to send notification",
