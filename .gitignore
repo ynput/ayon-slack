@@ -11,3 +11,4 @@ venv
 
 # ignore mkdocs build
 site/
+.docs-setup/
